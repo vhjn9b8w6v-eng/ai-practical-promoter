@@ -1,0 +1,4 @@
+﻿User-agent: *
+Allow: /
+
+Sitemap: https://vhjn9b8w6v-eng.github.io/ai-practical-promoter/sitemap.xml
