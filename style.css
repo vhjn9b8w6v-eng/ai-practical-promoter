@@ -1,0 +1,134 @@
+﻿* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: #080f1e;
+    color: #edf3ff;
+    font-family: "Segoe UI", Arial, sans-serif;
+    line-height: 1.6;
+}
+
+.container {
+    width: min(1100px, 90%);
+    margin: auto;
+}
+
+header {
+    border-bottom: 1px solid #1c2b43;
+    padding: 20px 0;
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    font-size: 24px;
+    font-weight: 800;
+    text-decoration: none;
+}
+
+.logo span, h1 span {
+    color: #48a6ff;
+}
+
+.telegram {
+    color: #b8d9ff;
+    text-decoration: none;
+}
+
+.hero {
+    padding-top: 110px;
+    padding-bottom: 100px;
+}
+
+.tag, .number {
+    color: #48a6ff;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+h1 {
+    font-size: clamp(36px, 6vw, 64px);
+    line-height: 1.15;
+    margin: 24px 0;
+}
+
+.hero p, .join p {
+    color: #a9b8ce;
+    max-width: 650px;
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.button {
+    display: inline-block;
+    background: #1687ed;
+    color: white;
+    padding: 13px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.button:hover {
+    background: #0872d2;
+}
+
+.topics {
+    padding-bottom: 90px;
+}
+
+h2 {
+    font-size: 30px;
+    margin-bottom: 28px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background: #101d32;
+    border: 1px solid #203653;
+    border-radius: 12px;
+    padding: 28px;
+}
+
+.card h3 {
+    margin: 18px 0 10px;
+    font-size: 21px;
+}
+
+.card p {
+    color: #a9b8ce;
+}
+
+.join {
+    background: #101d32;
+    border: 1px solid #203653;
+    border-radius: 14px;
+    padding: 45px;
+    margin-bottom: 80px;
+}
+
+footer {
+    border-top: 1px solid #1c2b43;
+    padding: 25px 0;
+    color: #71839e;
+}
+
+@media (max-width: 700px) {
+    .hero { padding-top: 70px; }
+    .cards { grid-template-columns: 1fr; }
+    .join { padding: 28px; }
+}
